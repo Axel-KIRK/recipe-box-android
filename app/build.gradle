@@ -1,0 +1,13 @@
+android {
+    namespace "app.recipebox"
+    compileSdk 35
+
+    signingConfigs {
+        release {
+            storeFile file("recipe-box.jks")
+            storePassword "apuOU1adijhh7MQHtW"
+            keyAlias "recipe-box"
+            keyPassword "apuOU1adijhh7MQHtW"
+        }
+    }
+}
